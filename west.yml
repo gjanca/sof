@@ -11,6 +11,8 @@ manifest:
       url-base: https://github.com/thesofproject
     - name: zephyrproject
       url-base: https://github.com/zephyrproject-rtos
+    - name: gjanca
+      url-base: https://github.com/gjanca
 
   # When upgrading projects here please run git log --oneline in the
   # project and if not too long then include the output in your commit
@@ -117,8 +119,8 @@ manifest:
 
     - name: zephyr
       repo-path: zephyr
-      revision: 25851fa15cdc2dc9c395807bce97fa81c46c10ee
-      remote: zephyrproject
+      revision: cfa40ff3e65c8c8987e2ff2fa686e7da28a6bf80
+      remote: gjanca
 
       # Import some projects listed in zephyr/west.yml@revision
       #
